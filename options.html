@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>ONOMARK Name Check — options</title>
+<link rel="stylesheet" href="popup.css" />
+<style>
+	body { width: auto; max-width: 560px; margin: 24px auto; font-size: 14px; }
+	button.primary { width: auto; padding: 8px 18px; }
+</style>
+</head>
+<body>
+	<header class="brand">
+		<img src="icons/icon48.png" alt="" width="32" height="32" />
+		<div>
+			<h1>ONOMARK Name Check — options</h1>
+			<p class="tagline">Trademark screening for the US &amp; Canada, powered by the ONOMARK API</p>
+		</div>
+	</header>
+
+	<form id="options-form">
+		<label for="api-key">Your ONOMARK API key</label>
+		<input id="api-key" type="password" autocomplete="off" placeholder="onmk_..." />
+		<p class="meta-line">Keys start with <code>onmk_</code>. Get a free key with 25 trial credits (valid 15 days, no card) in the <a href="https://onomark.com/developers/panel/" target="_blank" rel="noopener noreferrer">ONOMARK developer panel</a>.</p>
+		<button type="submit" class="primary">Save key</button>
+		<button type="button" id="test" class="primary">Test connection (costs 1 credit)</button>
+		<p id="status" class="meta-line" role="status"></p>
+	</form>
+
+	<h2>Privacy</h2>
+	<p>Your API key is stored only in this browser (in the extension's local storage) and is sent only to the ONOMARK API gateway, together with the name you ask to check. The extension does not collect analytics, does not track your browsing, and loads no remote code. Selected text is processed only when you use the right-click entry. Full policy: see PRIVACY.md in the extension package, or <a href="https://onomark.com/privacy/" target="_blank" rel="noopener noreferrer">onomark.com/privacy</a>.</p>
+	<p>Support: <a href="mailto:support@onomark.com">support@onomark.com</a></p>
+
+	<script src="api.js"></script>
+	<script src="options.js"></script>
+</body>
+</html>

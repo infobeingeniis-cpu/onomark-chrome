@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>ONOMARK Name Check</title>
+<link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+	<header class="brand">
+		<img src="icons/icon48.png" alt="" width="28" height="28" />
+		<div>
+			<h1>ONOMARK Name Check</h1>
+			<p class="tagline">Trademark screening for the US &amp; Canada</p>
+		</div>
+	</header>
+
+	<div id="nokey" class="notice" hidden>
+		<p>No API key yet. Get a free key with 25 trial credits (valid 15 days, no card) in the ONOMARK developer panel, then paste it in the options.</p>
+		<button id="open-options" type="button" class="primary">Set my API key</button>
+		<p class="meta-line"><a href="https://onomark.com/developers/panel/" target="_blank" rel="noopener noreferrer">Get a key at onomark.com</a></p>
+	</div>
+
+	<form id="check-form">
+		<label for="name">Name to check</label>
+		<input id="name" type="text" maxlength="100" minlength="2" required placeholder="e.g. Lumara" autocomplete="off" />
+		<label for="market">Register</label>
+		<select id="market">
+			<option value="US,CA" selected>United States + Canada</option>
+			<option value="US">United States</option>
+			<option value="CA">Canada</option>
+		</select>
+		<button id="run" type="submit" class="primary">Check name</button>
+	</form>
+
+	<div id="result" class="result"></div>
+
+	<footer>
+		<p>Each check is billed to your ONOMARK account in credits (100 per check at the starting tier). A screening tool, not legal advice. Full written reports, including logo comparison for the US &amp; EU: <a href="https://onomark.com" target="_blank" rel="noopener noreferrer">onomark.com</a>.</p>
+	</footer>
+
+	<script src="api.js"></script>
+	<script src="render.js"></script>
+	<script src="popup.js"></script>
+</body>
+</html>
